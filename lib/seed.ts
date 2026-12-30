@@ -34,25 +34,26 @@ const ITEMS: Array<[string, string, string, string, string, number, number, numb
 
 const CUSTOMERS: Array<[string, string, string, string, number, number]> = [
   // business, contact, area, phone, creditDays, openingReceivable
-  ["Malik Kiryana Store", "Muhammad Asif", "Johar Town", "0300 4411223", 15, 42000],
-  ["Al-Noor General Store", "Bilal Ahmed", "Model Town", "0321 7789001", 15, 18500],
-  ["Chaudhry Mini Market", "Nadeem Chaudhry", "Gulberg III", "0301 2345567", 30, 76000],
-  ["Haji Sons Traders", "Usman Haji", "Shahalam Market", "0333 4512390", 30, 128000],
-  ["New Rehmat Store", "Rehmat Ali", "Ichhra", "0345 8890123", 7, 9500],
-  ["Bismillah Mart", "Faisal Sheikh", "DHA Phase 4", "0300 9900112", 15, 0],
-  ["Gulberg Grocers", "Adnan Butt", "Garden Town", "0322 5566778", 15, 31000],
-  ["Shahbaz Cash & Carry", "Shahbaz Khan", "Faisal Town", "0300 1122334", 30, 215000],
-  ["Al-Falah Store", "Imran Yousaf", "Township", "0334 7766554", 7, 14500],
-  ["City Mart", "Kashif Mehmood", "Cantt Bazaar", "0311 4455667", 15, 26000],
+  // Sample records only. Phone numbers are fictional placeholders.
+  ["Malik Kiryana Store", "Muhammad Asif", "Johar Town", "0300 0000001", 15, 42000],
+  ["Al-Noor General Store", "Bilal Ahmed", "Model Town", "0300 0000002", 15, 18500],
+  ["Chaudhry Mini Market", "Nadeem Chaudhry", "Gulberg III", "0300 0000003", 30, 76000],
+  ["Haji Sons Traders", "Usman Haji", "Shahalam Market", "0300 0000004", 30, 128000],
+  ["New Rehmat Store", "Rehmat Ali", "Ichhra", "0300 0000005", 7, 9500],
+  ["Bismillah Mart", "Faisal Sheikh", "DHA Phase 4", "0300 0000006", 15, 0],
+  ["Gulberg Grocers", "Adnan Butt", "Garden Town", "0300 0000007", 15, 31000],
+  ["Shahbaz Cash & Carry", "Shahbaz Khan", "Faisal Town", "0300 0000008", 30, 215000],
+  ["Al-Falah Store", "Imran Yousaf", "Township", "0300 0000009", 7, 14500],
+  ["City Mart", "Kashif Mehmood", "Cantt Bazaar", "0300 0000010", 15, 26000],
 ];
 
 const SUPPLIERS: Array<[string, string, string, string, number, number]> = [
-  ["Punjab Rice Mills", "Haji Riaz", "Faisalabad", "041 2556677", 20, 185000],
-  ["Al-Habib Sugar Mills", "Tariq Mehmood", "Sheikhupura", "056 3311220", 15, 96000],
-  ["Dalda Distributor", "Naeem Butt", "Lahore", "042 35554433", 30, 142000],
-  ["Tapal Tea Agency", "Sohail Anwar", "Lahore", "042 37788990", 15, 68000],
-  ["Unilever Distributor", "Adeel Raza", "Lahore", "042 36677881", 30, 233000],
-  ["Shezan Beverages", "Hamza Iqbal", "Lahore", "042 39911220", 15, 41000],
+  ["Punjab Rice Mills", "Haji Riaz", "Faisalabad", "042 0000001", 20, 185000],
+  ["Al-Habib Sugar Mills", "Tariq Mehmood", "Sheikhupura", "042 0000002", 15, 96000],
+  ["Dalda Distributor", "Naeem Butt", "Lahore", "042 0000003", 30, 142000],
+  ["Tapal Tea Agency", "Sohail Anwar", "Lahore", "042 0000004", 15, 68000],
+  ["Unilever Distributor", "Adeel Raza", "Lahore", "042 0000005", 30, 233000],
+  ["Shezan Beverages", "Hamza Iqbal", "Lahore", "042 0000006", 15, 41000],
 ];
 
 const EXPENSE_CATEGORIES = [
@@ -275,11 +276,11 @@ export function createSeed(): DB {
     company: {
       name: "Bismillah G. Traders",
       tagline: "Retail Grocery & General Store",
-      address: "Shop 14, Sabzi Mandi Road",
+      address: "Demo Shop 1, Demo Street",
       city: "Lahore",
-      phone: "+92 300 1234567",
-      email: "accounts@bismillahgtraders.pk",
-      ntn: "1234567-8",
+      phone: "+92 300 0000000",
+      email: "accounts@example.com",
+      ntn: "0000000-0",
       openingCash: 350000,
       openingBank: 1850000,
     },
