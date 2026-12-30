@@ -1,17 +1,32 @@
+# dependencies
 node_modules
+.pnp
+.pnp.js
+
+# next.js
 .next
 out
 build
-.DS_Store
-*.pem
+
+# env files (keep the placeholder example)
+.env*
+!.env.example
+
+# debug logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.env*
-!.env.example
-.vercel
-*.tsbuildinfo
-next-env.d.ts
+.pnpm-debug.log*
 dev-server.log
 
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# test / coverage
+coverage
+
+# local tooling
 .vercel
+.DS_Store
+*.pem
